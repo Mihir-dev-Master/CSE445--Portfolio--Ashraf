@@ -1,0 +1,154 @@
+:root{
+  --primary:#003087;
+  --accent:#0b66c3;
+  --bg:#f7f9fc;
+  --muted:#6b7280;
+  --card:#ffffff;
+}
+
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:var(--bg);
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:0 16px;
+}
+
+/* Header */
+.site-header{
+  background:var(--primary);
+  color:white;
+}
+.header-inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 0;
+}
+.brand{
+  color:white;
+  font-weight:bold;
+  text-decoration:none;
+}
+.nav-toggle{
+  display:none;
+  background:none;
+  border:none;
+  font-size:20px;
+  color:white;
+}
+.main-nav ul{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+.main-nav a{
+  color:white;
+  text-decoration:none;
+}
+
+/* Hero */
+.hero{
+  padding:60px 0;
+  text-align:center;
+  background:#eef6ff;
+}
+.hero h1{ font-size:2rem; }
+.accent{ color:var(--accent); }
+.lead{ color:var(--muted); }
+.btn{
+  background:var(--primary);
+  color:white;
+  padding:10px 20px;
+  border-radius:6px;
+  text-decoration:none;
+  display:inline-block;
+}
+.btn.ghost{
+  background:transparent;
+  border:2px solid var(--primary);
+  color:var(--primary);
+}
+
+/* Features */
+.features{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+  padding:20px 0;
+}
+.card{
+  background:white;
+  padding:16px;
+  border-radius:8px;
+  box-shadow:0 5px 12px rgba(0,0,0,0.1);
+}
+
+/* About */
+.two-col{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+/* Academics */
+.dept-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.dept-card{
+  background:white;
+  padding:16px;
+  border-radius:8px;
+  box-shadow:0 5px 12px rgba(0,0,0,0.1);
+}
+
+/* Admissions Table */
+.deadlines{
+  width:100%;
+  border-collapse:collapse;
+}
+.deadlines th, .deadlines td{
+  border:1px solid #ddd;
+  padding:10px;
+}
+.deadlines th{
+  background:#f1f1f1;
+}
+
+/* Contact */
+.contact-form{
+  display:grid;
+  gap:10px;
+  max-width:600px;
+}
+.contact-form input,
+.contact-form textarea{
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+
+/* Footer */
+.site-footer{
+  background:var(--primary);
+  color:white;
+  text-align:center;
+  padding:16px 0;
+  margin-top:40px;
+}
+
+/* Responsive */
+@media(max-width:700px){
+  .nav-toggle{ display:block; }
+  .main-nav{ display:none; }
+  .main-nav.open{ display:block; }
+  .main-nav ul{ flex-direction:column; padding:10px; }
+  .two-col{ grid-template-columns:1fr; }
+}

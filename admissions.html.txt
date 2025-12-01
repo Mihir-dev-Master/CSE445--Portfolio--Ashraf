@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions -University of Skill Enrichment & Technology</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">University of Skill Enrichment & Technology</a>
+    <button class="nav-toggle">☰</button>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Admissions</h1>
+
+  <section class="admissions-content">
+
+    <h2>Application Process</h2>
+    <ol>
+      <li>Fill out online application form.</li>
+      <li>Upload required documents.</li>
+      <li>Pay the application fee.</li>
+      <li>Wait for confirmation.</li>
+    </ol>
+
+    <h2>Requirements</h2>
+    <ul>
+      <li>Academic certificates</li>
+      <li>National ID / Passport</li>
+      <li>2 Passport-size photos</li>
+    </ul>
+
+    <h2>Deadlines</h2>
+    <table class="deadlines">
+      <thead>
+        <tr>
+          <th>Semester</th>
+          <th>Opens</th>
+          <th>Closes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Spring</td><td>Jan 1</td><td>Feb 28</td></tr>
+        <tr><td>Summer</td><td>May 1</td><td>Jun 15</td></tr>
+        <tr><td>Fall</td><td>Aug 1</td><td>Sep 30</td></tr>
+      </tbody>
+    </table>
+
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy;© 2020 University of Skill Enrichment & Technology. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.querySelector('.nav-toggle')
+    .addEventListener('click', () => 
+      document.querySelector('.main-nav').classList.toggle('open')
+    );
+</script>
+
+</body>
+</html>

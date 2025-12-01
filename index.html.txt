@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University of Skill Enrichment & Technology- Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"> University of Skill Enrichment & Technology </a>
+    <button class="nav-toggle">☰</button>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>Welcome to <span class="accent">University of Skill Enrichment & Technology</span></h1>
+      <p class="lead">Empowering the next generation of leaders.</p>
+      <p>
+        <a class="btn" href="about.html">Learn More</a>
+        <a class="btn ghost" href="admissions.html">Apply Now</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="features container">
+    <article class="card">
+      <h3>Modern Curriculum</h3>
+      <p>Courses designed with industry needs in mind.</p>
+    </article>
+
+    <article class="card">
+      <h3>Experienced Faculty</h3>
+      <p>Highly qualified and research-active academic staff.</p>
+    </article>
+
+    <article class="card">
+      <h3>Campus Life</h3>
+      <p>Clubs, events, and campus experiences for students.</p>
+    </article>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; 2020 University of Skill Enrichment & Technology. All rights reserved.</p>
+    <p>Contact: info@uset.ac</p>
+    <p> Phone- 01560-002001, 01410-442001 </p>
+  </div>
+</footer>
+
+<script>
+  document.querySelector('.nav-toggle')
+    .addEventListener('click', () => 
+      document.querySelector('.main-nav').classList.toggle('open')
+    );
+</script>
+
+</body>
+</html>

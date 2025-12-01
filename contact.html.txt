@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact -University of Skill Enrichment & Technology</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">University of Skill Enrichment & Technology</a>
+    <button class="nav-toggle">☰</button>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Contact Us</h1>
+  <p>Please fill out the form below to contact us.</p>
+
+  <form class="contact-form" action="#" method="post" onsubmit="alert('Submitted!'); return false;">
+    <label>Name</label>
+    <input type="text" name="name" required>
+
+    <label>Email</label>
+    <input type="email" name="email" required>
+
+    <label>Message</label>
+    <textarea rows="5" name="message" required></textarea>
+
+    <button class="btn" type="submit">Send</button>
+  </form>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; © 2020 University of Skill Enrichment & Technology. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.querySelector('.nav-toggle')
+    .addEventListener('click', () => 
+      document.querySelector('.main-nav').classList.toggle('open')
+    );
+</script>
+
+</body>
+</html>

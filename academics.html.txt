@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academics -University of Skill Enrichment & Technology</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">University of Skill Enrichment & Technology</a>
+    <button class="nav-toggle">☰</button>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Academics</h1>
+  <p>Explore our academic departments:</p>
+
+  <section class="dept-grid">
+
+    <article class="dept-card">
+      <h3>Computer Science & Engineering (CSE)</h3>
+      <p>Programming, algorithms, AI, systems, software engineering.</p>
+    </article>
+
+    <article class="dept-card">
+      <h3>Electrical & Electronic Engineering (EEE)</h3>
+      <p>Electronics, circuits, power engineering, communication.</p>
+    </article>
+
+    <article class="dept-card">
+      <h3>Business Administration</h3>
+      <p>Management, finance, marketing, entrepreneurship.</p>
+    </article>
+
+    <article class="dept-card">
+      <h3>Mathematics & Statistics</h3>
+      <p>Advanced theoretical & applied mathematics.</p>
+    </article>
+
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy;© 2020 University of Skill Enrichment & Technology. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.querySelector('.nav-toggle')
+    .addEventListener('click', () => 
+      document.querySelector('.main-nav').classList.toggle('open')
+    );
+</script>
+
+</body>
+</html>

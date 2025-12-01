@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - University of Skill Enrichment & Technology</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">University of Skill Enrichment & Technology</a>
+    <button class="nav-toggle">☰</button>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>About University of Skill Enrichment & Technology</h1>
+
+  <div class="two-col">
+    <section>
+      <h2>Our History</h2>
+      <p>University of Skill Enrichment & Technology was founded to provide accessible world-class education and research facilities. </p>
+    </section>
+
+    <section>
+      <h2>Mission</h2>
+      <p>The University of Skill Enrichment and Technology (USET) is committed to transforming Bangladesh’s youth into skilled, innovative, and technology-driven professionals by providing practical, industry-oriented education. Our mission is to bridge the gap between academia and employment and ensure inclusive access to quality higher education for all.
+
+Through hands-on learning, entrepreneurship, research, and global collaboration, USET aims to empower individuals to drive sustainable development and lead with purpose in a rapidly evolving world..</p>
+
+      <h2>Vision</h2>
+      <p>To transform the country into a skilled and smart nation by empowering youth with future-ready skills, innovation, and technology-driven education for national progress and global competitiveness..</p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; © 2020 University of Skill Enrichment & Technology. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.querySelector('.nav-toggle')
+    .addEventListener('click', () => 
+      document.querySelector('.main-nav').classList.toggle('open')
+    );
+</script>
+
+</body>
+</html>
